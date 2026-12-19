@@ -1,0 +1,66 @@
+EZRyde  /  Ride guide
+======================
+
+Getting started
+
+1. Extract the ZIP. Keep the EZRyde folder and its assets together.
+2. Open index.html in a browser. Choose Quick ride for the first course.
+3. To choose a course or customize a bike, select Play EZRyde, then MTB.
+   You can also open game.html by itself for a full-window game.
+
+No installation, account or internet connection is required. If the keys
+scroll the website, click inside the game first. Use the arrow keys and
+Enter to move through menus. On a touch screen, turn the device sideways.
+
+Your first jump
+
+Hold W to pedal. Let go as you leave the ramp. Tap A or D in the air for
+a whip, then release it so the wheels line up with the slope. Land cleanly
+to bank the trick. On later courses, look for the steering hint at the start
+and tap the indicated key early to clear the rock.
+
+  On dirt       W pedal    S brake    A / D steer
+  In the air    W No-Hander    S Superman    A / D whip
+  Arrow keys    Left / Right spin    Up backflip    Down frontflip
+  Recovery      Tap R to restart    Hold R to return to the last checkpoint
+  Options       Esc pause    C camera    M sound    H hints    F3 performance
+
+Finish a course for one star and unlock the next one. Chase time and score
+targets for more stars. Spend coins on 12 bikes in Garage and improve parts
+in Upgrades. Land tricks to build skill levels. MTB has 20 courses in four
+regions. Ebikes, Downhill and MX are previews only.
+
+Exploring the website
+
+Browse 20 fictional trails, four parks and 12 sample events. Save a trail
+with the heart, inspect its elevation profile, or draw your own route.
+The language switch changes the website between English and Simplified
+Chinese. Game menus are in English.
+
+All sample places, riders and events are fictional. The illustrated map and
+sample GPX files are unsuitable for navigation. Community posts, reports,
+RSVPs and reminders are local simulations. They never contact anyone.
+
+Saves and troubleshooting
+
+Progress and site changes use this browser's local storage. Others using
+the same browser profile can see them. Clearing site data erases them.
+Some browsers separate local files or block saves entirely. Use the same
+browser, folder and launch method to keep your progress together.
+
+If the embedded game is blank, open game.html directly. For slower devices,
+turn on Potato mode in the launcher. It lowers graphics detail and caps
+the frame rate at 30. Actual performance depends on your device.
+
+Optional hosting
+
+To put the demo on a static host, use the contents of EZRyde as the site
+root, with index.html and game.html beside the assets folder. For Vercel,
+import a repository containing those files at its root and use the Other
+preset. No build or environment variables are required. The included
+vercel.json allows this version of the inline game script by its SHA-256
+hash. Update that hash if you edit the script before hosting.
+
+The archive includes all editable HTML, CSS, JavaScript and SVG artwork.
+The game bundles its own code, illustrations and audio generation in one
+file. See LICENSE.txt for code and icon credits.
